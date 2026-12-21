@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>쌍령동 은혜교회 · 처음 오시는 분께</title>
+<meta name="description" content="경기 광주시 쌍령동 경충대로, 버스정류장 바로 앞 은혜교회입니다. 어르신부터 아이들까지 한 예배당에서 함께 예배합니다. 처음 오셔도 괜찮아요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="쌍령동 은혜교회 · 처음 오셔도 괜찮아요">
+<meta property="og:description" content="경충대로 버스정류장 바로 앞. 어르신부터 아이들까지 함께 예배하는 동네 교회입니다.">
+<meta property="og:image" content="https://eunhye-ssangryeong.pages.dev/og.png">
+<meta property="og:url" content="https://eunhye-ssangryeong.pages.dev/">
+<meta name="theme-color" content="#f4ede1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f4ede1'/%3E%3Cpath d='M32 12v40M20 24h24' stroke='%23d4512c' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --paper:#f4ede1; --paper2:#ebe2d2; --ink:#1f1b16; --ink2:#5b5248; --line:#d8ccb8;
+  --accent:#d4512c; --accent-ink:#fff;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:17px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:14px;letter-spacing:.18em;color:var(--accent);font-weight:700;margin:0 0 14px}
+h3{font-size:26px;line-height:1.35;margin:0 0 18px;font-weight:800;letter-spacing:-.02em}
+p{margin:0 0 12px;color:var(--ink2)}
+
+/* hero */
+.hero{padding:64px 0 48px;position:relative;overflow:hidden}
+.hero .place{font-size:15px;color:var(--ink2);font-weight:600;display:flex;align-items:center;gap:8px}
+.hero .place:before{content:"";width:22px;height:2px;background:var(--accent)}
+.hero h1{font-size:clamp(38px,10vw,58px);line-height:1.18;letter-spacing:-.035em;margin:18px 0 20px;font-weight:900}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{font-size:18px;color:var(--ink);max-width:30em}
+.cross{position:absolute;right:-30px;top:30px;width:180px;opacity:.09;pointer-events:none}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;border-radius:14px;
+  text-decoration:none;font-weight:700;font-size:17px;border:1.5px solid var(--ink);background:transparent}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.wide{grid-column:1/-1}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* cards */
+.cards{display:grid;gap:12px}
+.card{background:#fffaf2;border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 18px}
+.card b{display:block;font-size:19px;margin-bottom:6px;color:var(--ink)}
+.card p{margin:0;font-size:16px}
+.card .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.08em;margin-bottom:8px}
+
+/* worship */
+.times{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.times li{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:18px 2px;border-bottom:1px solid var(--line)}
+.times .name{font-weight:800;font-size:19px}
+.times .when{font-weight:700;font-size:18px;text-align:right;color:var(--ink)}
+.times .when.ask{color:var(--accent);font-size:15px;align-self:center}
+.times .note{grid-column:1/-1;font-size:15px;color:var(--ink2)}
+.badge{display:inline-block;font-size:12px;font-weight:700;background:var(--accent);color:#fff;border-radius:99px;padding:2px 9px;margin-left:6px;vertical-align:3px}
+.small{font-size:14px;color:var(--ink2);margin-top:14px}
+
+/* steps */
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{position:relative;padding:0 0 22px 52px}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;
+  background:var(--ink);color:var(--paper);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:16px}
+.steps b{display:block;font-size:18px;margin-bottom:2px}
+.steps p{margin:0;font-size:16px}
+
+/* video */
+.video{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#000;cursor:pointer;border:0;padding:0;width:100%;display:block}
+.video img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
+.video .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.video .play span{width:72px;height:72px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.video .play svg{width:28px;height:28px;margin-left:4px}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vcap{font-size:15px;color:var(--ink2);margin:10px 2px 26px}
+.shorts{display:grid;grid-auto-flow:column;grid-auto-columns:42%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:0 -22px;padding-left:22px;padding-right:22px}
+.short{scroll-snap-align:start;text-decoration:none}
+.short .th{aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--paper2)}
+.short img{width:100%;height:100%;object-fit:cover;display:block}
+.short span{display:block;font-size:14px;line-height:1.45;margin-top:8px;font-weight:600;color:var(--ink)}
+@media(min-width:640px){.shorts{grid-auto-columns:23%;margin:0;padding:0}}
+
+/* map */
+.addr{font-size:21px;font-weight:800;margin:0 0 4px;color:var(--ink)}
+.landmarks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
+.landmarks li{padding-left:18px;position:relative;color:var(--ink2);font-size:16px}
+.landmarks li:before{content:"";position:absolute;left:2px;top:11px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.mapdraw{margin:22px 0 6px;background:#fffaf2;border:1px solid var(--line);border-radius:var(--r);padding:10px}
+.mapdraw svg{width:100%;height:auto;display:block}
+
+/* closing */
+.closing{text-align:center;padding:64px 0 40px}
+.closing h3{font-size:28px}
+.closing .verse{font-size:16px;color:var(--ink2);margin-top:6px}
+footer{padding:28px 0 calc(110px + env(safe-area-inset-bottom));font-size:13px;color:var(--ink2);border-top:1px solid var(--line)}
+footer a{color:var(--ink2)}
+
+/* sticky bar (mobile) */
+.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(244,237,225,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);
+  display:grid;grid-template-columns:1fr 1fr;gap:8px;z-index:10;transform:translateY(110%);transition:transform .3s}
+.bar.show{transform:none}
+.bar .btn{min-height:50px;font-size:16px}
+@media(min-width:900px){.bar{display:none}footer{padding-bottom:40px}}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+  ✏️ 교회에서 고칠 곳은 「예배 안내」 한 군데입니다.
+  시간이 확정되면 class="when ask" 줄을  <span class="when">오전 11:00</span>  처럼 바꾸세요.
+============================================================ -->
+
+<header class="hero">
+  <div class="wrap">
+    <svg class="cross" viewBox="0 0 100 140" aria-hidden="true"><path d="M50 6v128M14 42h72" stroke="#1f1b16" stroke-width="9" stroke-linecap="round" fill="none"/></svg>
+    <div class="place">경기 광주시 쌍령동</div>
+    <h1>처음 오셔도<br><em>괜찮아요.</em></h1>
+    <p class="lead">경충대로 버스정류장 바로 앞, 은혜교회입니다.<br>오랫동안 믿음을 지켜 온 어르신들과 청년·청소년, 아이들이 한 예배당에서 함께 예배합니다.</p>
+    <div class="btns">
+      <a class="btn primary" href="tel:0317978291"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>전화하기</a>
+      <a class="btn" href="https://map.kakao.com/link/to/14851230" id="route1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-7.4 7-12.5A7 7 0 0 0 5 9.5C5 14.6 12 22 12 22z"/><circle cx="12" cy="9.5" r="2.5"/></svg>길찾기</a>
+      <a class="btn wide" href="#worship">예배 시간 보기 ↓</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>이런 교회예요</h2>
+    <h3>크지 않지만,<br>서로의 얼굴을 아는 교회</h3>
+    <div class="cards">
+      <div class="card"><span class="tag">함께</span><b>세대가 한 자리에</b><p>어르신에게 익숙한 찬송과 청년들의 새 찬양이 같은 예배 안에 있습니다. 주일 오후 온세대예배는 아이부터 어르신까지 온 가족이 함께 드립니다.</p></div>
+      <div class="card"><span class="tag">기도</span><b>함께 기도하는 교회</b><p>새벽기도와 수요기도회, 그리고 21일 동안 매일 저녁 모였던 다니엘기도회까지. 기도가 필요하시면 언제든 말씀해 주세요. 이름을 밝히지 않으셔도 함께 기도합니다.</p></div>
+      <div class="card"><span class="tag">동네</span><b>쌍령동과 함께</b><p>버스정류장에서 팝콘을 나누고, 「당신의 가정을 축복합니다」 피켓을 들고, 교회 앞 길을 청소합니다. 정류장에서 저희를 보셨다면 그 교회가 맞아요.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="worship">
+  <div class="wrap">
+    <h2>예배 안내</h2>
+    <h3>언제 오시면 될까요</h3>
+    <ul class="times">
+      <li><span class="name">주일예배</span><span class="when ask">시간 전화 안내</span><span class="note">주일 오전, 본당</span></li>
+      <li><span class="name">온세대예배<span class="badge">처음이라면 여기</span></span><span class="when ask">시간 전화 안내</span><span class="note">주일 오후 · 아이와 함께 오셔도 괜찮아요. 조금 소란스러워도 괜찮습니다.</span></li>
+      <li><span class="name">수요기도회</span><span class="when ask">시간 전화 안내</span><span class="note">수요일</span></li>
+      <li><span class="name">새벽기도</span><span class="when ask">시간 전화 안내</span><span class="note">평일 새벽</span></li>
+    </ul>
+    <p class="small">특별기도회 기간에는 시간이 바뀔 수 있어요. 오시기 전에 <a href="tel:0317978291">031-797-8291</a>로 한 번 물어봐 주시면 가장 정확합니다.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>처음 오시는 날</h2>
+    <h3>이렇게 오시면 돼요</h3>
+    <ol class="steps">
+      <li><b>그냥 들어오세요</b><p>입구에서 "처음 왔어요" 한마디면 자리까지 안내해 드립니다.</p></li>
+      <li><b>이름을 적지 않으셔도 돼요</b><p>등록은 몇 번 와 보시고 마음이 정해지면 그때 하셔도 됩니다.</p></li>
+      <li><b>옷차림은 평소처럼</b><p>동네 마실 나오듯 편하게 오세요.</p></li>
+      <li><b>아이와 함께라면 온세대예배로</b><p>온 가족이 함께 드리는 예배라 아이가 있어도 눈치 보지 않으셔도 됩니다.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>미리 들어보기</h2>
+    <h3>어떤 이야기를 하는지<br>먼저 들어보세요</h3>
+    <button class="video" data-id="drpj1KL3lIQ" aria-label="설교 영상 재생: 기도는 사라지지 않습니다">
+      <img src="https://i.ytimg.com/vi/drpj1KL3lIQ/hqdefault.jpg" alt="" loading="lazy">
+      <span class="play"><span><svg viewBox="0 0 24 24" fill="#fff"><path d="M6 4l15 8-15 8z"/></svg></span></span>
+    </button>
+    <p class="vcap">「기도는 사라지지 않습니다」 · 누가복음 18:1–8 · 13분</p>
+    <div class="shorts">
+      <a class="short" href="https://www.youtube.com/shorts/Zukxxcah8Bw" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/Zukxxcah8Bw/oardefault.jpg" onerror="this.src='https://i.ytimg.com/vi/Zukxxcah8Bw/hqdefault.jpg'" alt="" loading="lazy"></div><span>추수감사주일, 함께 나눈 애찬</span></a>
+      <a class="short" href="https://www.youtube.com/shorts/hMRKgxl7x9c" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/hMRKgxl7x9c/oardefault.jpg" onerror="this.src='https://i.ytimg.com/vi/hMRKgxl7x9c/hqdefault.jpg'" alt="" loading="lazy"></div><span>숨 쉴 수 있으면, 걸을 수 있으면 · 팝콘&amp;피켓 전도</span></a>
+      <a class="short" href="https://www.youtube.com/shorts/9Md801FaP-8" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/9Md801FaP-8/oardefault.jpg" onerror="this.src='https://i.ytimg.com/vi/9Md801FaP-8/hqdefault.jpg'" alt="" loading="lazy"></div><span>다니엘기도회, 가정을 위하여</span></a>
+      <a class="short" href="https://www.youtube.com/shorts/qxKfwAP5c5Y" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/qxKfwAP5c5Y/oardefault.jpg" onerror="this.src='https://i.ytimg.com/vi/qxKfwAP5c5Y/hqdefault.jpg'" alt="" loading="lazy"></div><span>살려 달라던 그 기도, 기억하세요?</span></a>
+    </div>
+    <p class="small"><a href="https://www.youtube.com/channel/UCLgTZZmmB6lwbPaRA5Gfm8g" target="_blank" rel="noopener">유튜브 「은혜교회」 채널에서 더 보기 →</a></p>
+  </div>
+</section>
+
+<section id="map">
+  <div class="wrap">
+    <h2>오시는 길</h2>
+    <p class="addr">경기 광주시 경충대로 1468-1</p>
+    <p>쌍령동 · 경충대로변 버스정류장 바로 앞 건물</p>
+    <div class="mapdraw" aria-hidden="true">
+      <svg viewBox="0 0 340 200" font-family="Pretendard,sans-serif">
+        <rect width="340" height="200" fill="#fffaf2"/>
+        <path d="M95 -10 L245 210" stroke="#efd9a8" stroke-width="34"/>
+        <path d="M95 -10 L245 210" stroke="#fff" stroke-width="1.5" stroke-dasharray="8 8"/>
+        <text x="236" y="172" font-size="12" fill="#8a7a63" transform="rotate(56 236 172)">경충대로</text>
+        <rect x="186" y="82" width="46" height="34" rx="6" fill="#d4512c"/>
+        <path d="M209 88v22M201 96h16" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        <text x="238" y="104" font-size="15" font-weight="800" fill="#1f1b16">은혜교회</text>
+        <rect x="160" y="70" width="18" height="12" rx="3" fill="#3b6fd8"/><text x="162" y="79.5" font-size="8" fill="#fff" font-weight="700">BUS</text>
+        <rect x="34" y="96" width="74" height="26" rx="5" fill="#ebe2d2"/><text x="40" y="113" font-size="11" fill="#5b5248">주민자치센터</text>
+        <rect x="196" y="30" width="80" height="24" rx="5" fill="#ebe2d2"/><text x="204" y="46" font-size="11" fill="#5b5248">쌍령2통 마을회관</text>
+        <rect x="40" y="150" width="86" height="26" rx="5" fill="#ebe2d2"/><text x="47" y="167" font-size="11" fill="#5b5248">광주푸른초등학교</text>
+      </svg>
+    </div>
+    <p class="small" style="margin-top:4px">약도는 위치 감을 잡기 위한 그림이에요. 정확한 길은 아래 지도 앱으로 보세요.</p>
+    <ul class="landmarks">
+      <li>교회 앞에 버스정류장이 있어요</li>
+      <li>쌍령동 주민자치센터, 쌍령2통 마을회관과 가까워요</li>
+      <li>광주푸른초등학교에서 경충대로를 따라 조금 올라오면 됩니다</li>
+    </ul>
+    <div class="btns">
+      <a class="btn primary" href="https://place.map.kakao.com/14851230" target="_blank" rel="noopener">카카오맵</a>
+      <a class="btn" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%20%EA%B4%91%EC%A3%BC%EC%8B%9C%20%EA%B2%BD%EC%B6%A9%EB%8C%80%EB%A1%9C%201468-1" target="_blank" rel="noopener">네이버 지도</a>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <h3>예수님은 당신을 사랑하십니다.<br>당신의 가정을 축복합니다.</h3>
+    <p class="verse">2027 · 예수의 빛으로 세상을 비추는 교회</p>
+    <div class="btns" style="max-width:420px;margin:28px auto 0">
+      <a class="btn primary wide" href="tel:0317978291">031-797-8291 전화하기</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    은혜교회 · 경기 광주시 경충대로 1468-1 (쌍령동) · <a href="tel:0317978291">031-797-8291</a><br>
+    <a href="https://www.youtube.com/channel/UCLgTZZmmB6lwbPaRA5Gfm8g" target="_blank" rel="noopener">YouTube</a>
+  </div>
+</footer>
+
+<nav class="bar" id="bar" aria-label="빠른 연락">
+  <a class="btn primary" href="tel:0317978291">전화하기</a>
+  <a class="btn" href="#map">오시는 길</a>
+</nav>
+
+<script>
+// 설교 영상: 누를 때만 유튜브를 불러와 첫 화면을 가볍게
+document.querySelectorAll('.video').forEach(function(b){
+  b.addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0&playsinline=1';
+    f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen=true; f.title='은혜교회 설교';
+    b.replaceChildren(f);
+  },{once:true});
+});
+// 첫 화면을 지나면 아래 연락 바 표시
+var bar=document.getElementById('bar'),hero=document.querySelector('.hero');
+new IntersectionObserver(function(e){bar.classList.toggle('show',!e[0].isIntersecting)}).observe(hero);
+</script>
+</body>
+</html>
